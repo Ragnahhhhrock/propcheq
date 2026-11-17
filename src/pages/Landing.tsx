@@ -612,21 +612,6 @@ export default function Landing() {
               </div>
             </div>
             <div>
-              <h4 className="text-sm font-bold uppercase tracking-widest text-white/60">Contact</h4>
-              <ul className="mt-4 space-y-2.5 text-sm">
-                <li>
-                  <a href="mailto:hello@propcheq.com" className="inline-flex items-center gap-2 text-white/85 hover:text-white">
-                    <Mail className="h-4 w-4 text-brand-teal" /> hello@propcheq.com — sales & general
-                  </a>
-                </li>
-                <li>
-                  <a href="mailto:support@propcheq.com" className="inline-flex items-center gap-2 text-white/85 hover:text-white">
-                    <Mail className="h-4 w-4 text-brand-teal" /> support@propcheq.com — help & support
-                  </a>
-                </li>
-              </ul>
-            </div>
-            <div>
               <h4 className="text-sm font-bold uppercase tracking-widest text-white/60">Get started</h4>
               <div className="mt-4 flex flex-col items-start gap-3">
                 <Button asChild className="rounded-full bg-brand-gradient font-semibold text-white hover:opacity-90">
