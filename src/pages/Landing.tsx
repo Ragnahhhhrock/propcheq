@@ -11,7 +11,6 @@ import {
   Check,
   X,
   Star,
-  Mail,
   Menu,
   User,
   KeyRound,
